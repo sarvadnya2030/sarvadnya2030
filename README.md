@@ -4,6 +4,6 @@
 
 <br><br>
 
-<a href="https://huggingface.co/Ram20307">hugging face</a> &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=Q1n374MAAAAJ&amp;hl=en">google scholar</a> &nbsp;·&nbsp; <a href="https://github.com/huggingface/peft/pull/4103">peft PR</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/sarvadnya-bhatlawande-83859a290">linkedin</a> &nbsp;·&nbsp; <a href="mailto:sarvadnya.bhatlawande2005@gmail.com">email</a>
+<a href="https://huggingface.co/Ram20307">hugging face</a> &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=Q1n374MAAAAJ&amp;hl=en">google scholar</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/sarvadnya-bhatlawande-83859a290">linkedin</a> &nbsp;·&nbsp; <a href="mailto:sarvadnya.bhatlawande2005@gmail.com">email</a>
 
 </div>
